@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+
+<html class="light" lang="tg"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ee2b6c",
+                        "secondary": "#26a69a",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221016",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Lexend', sans-serif;
+        }
+        .circular-progress {
+            background: radial-gradient(closest-side, white 79%, transparent 80% 100%),
+                        conic-gradient(#ee2b6c 60%, #e6dbdf 0);
+        }
+        .dark .circular-progress {
+            background: radial-gradient(closest-side, #221016 79%, transparent 80% 100%),
+                        conic-gradient(#ee2b6c 60%, #3d262d 0);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#181113] dark:text-white min-h-screen">
+<div class="max-w-[480px] mx-auto min-h-screen flex flex-col pb-20">
+<!-- TopAppBar -->
+<header class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10">
+<div class="flex size-12 shrink-0 items-center justify-center bg-primary/10 rounded-full">
+<span class="material-symbols-outlined text-primary">face_3</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em] flex-1 px-4">Салом, Мадина</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex size-12 cursor-pointer items-center justify-center rounded-full bg-transparent hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+<span class="material-symbols-outlined text-[#181113] dark:text-white" style="font-size: 24px;">settings</span>
+</button>
+</div>
+</header>
+<main class="flex-1">
+<!-- Pregnancy Progress Circular Section -->
+<div class="p-4 flex flex-col items-center justify-center">
+<div class="relative size-48 flex items-center justify-center">
+<div class="circular-progress absolute inset-0 rounded-full"></div>
+<div class="relative flex flex-col items-center">
+<span class="text-3xl font-bold text-primary">60%</span>
+<span class="text-xs uppercase tracking-wider opacity-60">Гузашт</span>
+</div>
+</div>
+<p class="mt-4 text-sm font-medium opacity-70">Шумо дар моҳи 6-ум ҳастед</p>
+</div>
+<!-- Central Card: Baby Week Info -->
+<div class="p-4 @container">
+<div class="flex flex-col items-stretch justify-start rounded-xl overflow-hidden shadow-sm bg-white dark:bg-zinc-900 border border-gray-100 dark:border-zinc-800">
+<div class="w-full bg-center bg-no-repeat aspect-[16/9] bg-cover" data-alt="Illustration of a cute growing baby in the womb" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDn_352wvvhZqGYgblFNYxoPSvZ7bjWvW_gfucbQHIQ5xmU6HpSdzTPTWpPwU1l5TNu_aKLwo-Ga0LhRtI0FoQve8Eyantv2K1V5Y5Yv35VCIwAgn8Zdkch1rkXqp2ALNuGGJ50mE0SKBE_9vEhU614FVEc3Sgt7KCTSC-3NsYrhCHJUX7Paao_aq9E48bGKGL4yy_0Ko8OYrk5wwy2_g4IZBS_TbmJDhm1IbJTX64kGwTU6xsL3n1ncnsvSFP2JANe3JIXWo3rCfZO");'>
+</div>
+<div class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-1 py-4 px-5">
+<p class="text-primary text-sm font-bold uppercase tracking-wider">Имрӯз</p>
+<h3 class="text-[#181113] dark:text-white text-2xl font-bold leading-tight tracking-[-0.015em]">Ҳафтаи 24</h3>
+<div class="flex items-center gap-2 mt-1">
+<span class="material-symbols-outlined text-secondary text-lg">restaurant</span>
+<p class="text-[#89616f] dark:text-pink-200/60 text-base font-normal leading-normal">Кӯдаки шумо андозаи ҷуворимакка аст</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Stats Bubbles -->
+<div class="flex flex-wrap gap-3 p-4">
+<div class="flex min-w-[100px] flex-1 flex-col items-center gap-1 rounded-2xl p-4 border border-gray-200 dark:border-zinc-800 bg-white/50 dark:bg-zinc-900/50">
+<span class="material-symbols-outlined text-secondary mb-1">monitor_weight</span>
+<p class="text-xs font-medium opacity-60">Вазн</p>
+<p class="text-[#181113] dark:text-white tracking-tight text-lg font-bold">65 кг</p>
+</div>
+<div class="flex min-w-[100px] flex-1 flex-col items-center gap-1 rounded-2xl p-4 border border-gray-200 dark:border-zinc-800 bg-white/50 dark:bg-zinc-900/50">
+<span class="material-symbols-outlined text-primary mb-1">straighten</span>
+<p class="text-xs font-medium opacity-60">Қад</p>
+<p class="text-[#181113] dark:text-white tracking-tight text-lg font-bold">30 см</p>
+</div>
+<div class="flex min-w-[100px] flex-1 flex-col items-center gap-1 rounded-2xl p-4 border border-gray-200 dark:border-zinc-800 bg-white/50 dark:bg-zinc-900/50">
+<span class="material-symbols-outlined text-orange-400 mb-1">calendar_today</span>
+<p class="text-xs font-medium opacity-60">Рӯзҳои боқӣ</p>
+<p class="text-[#181113] dark:text-white tracking-tight text-lg font-bold">112</p>
+</div>
+</div>
+<!-- Tip of the Day Header -->
+<div class="px-4 pt-4">
+<h3 class="text-[#181113] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Маслиҳати рӯз</h3>
+</div>
+<!-- Tip of the Day Card -->
+<div class="p-4">
+<div class="flex items-start gap-4 p-4 rounded-xl bg-secondary/10 border border-secondary/20">
+<div class="bg-secondary p-2 rounded-lg shrink-0">
+<span class="material-symbols-outlined text-white">lightbulb</span>
+</div>
+<div>
+<p class="text-[#181113] dark:text-white font-medium mb-1">Об бисёр нӯшед</p>
+<p class="text-sm text-[#89616f] dark:text-pink-100/70 leading-relaxed">
+                            Дар давраи ҳомиладорӣ нӯшидани оби тоза барои саломатии шумо ва кӯдакатон хеле муҳим аст. Кӯшиш кунед рӯзе 8 истакон об нӯшед.
+                        </p>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation (iOS Style) -->
+<nav class="fixed bottom-0 left-0 right-0 max-w-[480px] mx-auto bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-t border-gray-200 dark:border-zinc-800 flex justify-around py-3 px-6">
+<button class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">home</span>
+<span class="text-[10px] font-medium">Асосӣ</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-gray-400">
+<span class="material-symbols-outlined">calendar_month</span>
+<span class="text-[10px] font-medium">Тақвим</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-gray-400">
+<span class="material-symbols-outlined">favorite</span>
+<span class="text-[10px] font-medium">Саломатӣ</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-gray-400">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-medium">Профил</span>
+</button>
+</nav>
+</div>
+</body></html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+
+<html class="light" lang="tg"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ee2b6c",
+                        "background-light": "#fdf8f4", /* Pastel beige-ish background */
+                        "background-dark": "#221016",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Lexend', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen">
+<div class="relative flex h-full min-h-screen w-full flex-col max-w-[430px] mx-auto overflow-x-hidden shadow-2xl bg-background-light dark:bg-background-dark">
+<!-- TopAppBar -->
+<header class="flex items-center bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md sticky top-0 z-10 p-4 pb-2 justify-between">
+<div class="text-[#181113] dark:text-white flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined cursor-pointer">arrow_back_ios</span>
+</div>
+<h2 class="text-[#181113] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">Биёед шинос шавем</h2>
+</header>
+<main class="flex-1 flex flex-col">
+<!-- HeadlineText -->
+<div class="px-4 pt-8">
+<h3 class="text-[#181113] dark:text-white tracking-light text-3xl font-bold leading-tight pb-2">Хуш омадед!</h3>
+</div>
+<!-- BodyText -->
+<div class="px-4">
+<p class="text-[#4e3a41] dark:text-gray-300 text-base font-normal leading-normal pb-6">Барои дақиқ ҳисоб кардани мӯҳлати ҳомиладорӣ маълумоти зеринро ворид кунед.</p>
+</div>
+<!-- TextField -->
+<div class="flex flex-col gap-4 px-4 py-3">
+<label class="flex flex-col w-full">
+<p class="text-[#181113] dark:text-white text-base font-medium leading-normal pb-2">Номи Шумо чист?</p>
+<input class="form-input flex w-full rounded-xl text-[#181113] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#e6dbdf] dark:border-gray-700 bg-white dark:bg-[#2d1a20] h-14 placeholder:text-[#89616f] dark:placeholder:text-gray-500 p-[15px] text-base font-normal leading-normal transition-all" placeholder="Мадина" type="text" value=""/>
+</label>
+</div>
+<!-- SectionHeader -->
+<div class="px-4 pt-6">
+<h3 class="text-[#181113] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] pb-2">Рӯзи аввали ҳайзи охирин</h3>
+</div>
+<!-- Date Picker Component -->
+<div class="px-4">
+<div class="flex items-center gap-3 p-4 bg-white dark:bg-[#2d1a20] border border-[#e6dbdf] dark:border-gray-700 rounded-xl cursor-pointer">
+<span class="material-symbols-outlined text-primary">calendar_today</span>
+<span class="text-[#181113] dark:text-white text-base">Интихоби сана</span>
+<span class="material-symbols-outlined ml-auto text-[#89616f]">expand_more</span>
+</div>
+</div>
+<!-- Visual Decoration / Image -->
+<div class="mt-auto px-4 py-8 flex justify-center">
+<div class="w-24 h-24 rounded-full bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-5xl">child_care</span>
+</div>
+</div>
+</main>
+<!-- Fixed Bottom Button -->
+<footer class="p-4 pb-8 sticky bottom-0 bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-sm">
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 px-6 rounded-xl text-lg shadow-lg active:scale-[0.98] transition-all">
+                Ҳисоб кардан
+            </button>
+</footer>
+</div>
+</body></html>

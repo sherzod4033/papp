@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+
+<html class="light" lang="tg"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;family=Noto+Sans:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ee2b6c",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221016",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Lexend', 'Noto Sans', sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen">
+<div class="relative flex h-full min-h-screen w-full flex-col bg-white dark:bg-background-dark max-w-[430px] mx-auto shadow-2xl overflow-x-hidden">
+<!-- TopAppBar -->
+<div class="flex items-center bg-white dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10">
+<div class="text-[#181113] dark:text-white flex size-12 shrink-0 items-center cursor-pointer" data-icon="ArrowLeft">
+<span class="material-symbols-outlined text-2xl">arrow_back_ios</span>
+</div>
+<h2 class="text-[#181113] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">Ҳисобкунаки дард</h2>
+</div>
+<!-- Timer Section -->
+<div class="flex flex-col items-center justify-center py-10 px-4">
+<!-- TitleText (Timer) -->
+<div class="mb-8">
+<h1 class="text-[#181113] dark:text-white text-[56px] font-bold leading-tight tracking-[-0.015em] text-center">00:00</h1>
+<p class="text-[#89616f] dark:text-gray-400 text-center text-sm font-medium">Давомнокии охирин</p>
+</div>
+<!-- Central Circular Button -->
+<div class="relative flex justify-center items-center group">
+<div class="absolute inset-0 bg-primary/20 rounded-full scale-110 blur-xl"></div>
+<button class="relative z-10 flex size-48 flex-col items-center justify-center rounded-full bg-primary text-white shadow-lg transition-transform active:scale-95 border-8 border-white dark:border-background-dark">
+<span class="material-symbols-outlined text-5xl mb-2">play_arrow</span>
+<span class="text-xl font-bold tracking-wider">Оғоз</span>
+</button>
+</div>
+<p class="mt-10 text-[#89616f] dark:text-gray-400 text-center px-10 text-sm leading-relaxed">
+                Вақте ки дард оғоз мешавад, тугмаро пахш кунед. Мо фосила ва давомнокии онро сабт мекунем.
+            </p>
+</div>
+<!-- Tabs -->
+<div class="mt-4">
+<div class="pb-3">
+<div class="flex border-b border-[#e6dbdf] dark:border-gray-700 px-4 justify-between">
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-primary text-primary pb-[13px] pt-4 flex-1" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">Оғоз</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-[#89616f] dark:text-gray-400 pb-[13px] pt-4 flex-1" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">Давомнокӣ</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-[#89616f] dark:text-gray-400 pb-[13px] pt-4 flex-1" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">Фосила</p>
+</a>
+</div>
+</div>
+</div>
+<!-- History Section Header -->
+<div class="px-4 py-2 flex justify-between items-center">
+<h3 class="text-[#181113] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Таърихи дардҳо</h3>
+<button class="text-primary text-sm font-bold">Тоза кардан</button>
+</div>
+<!-- History List -->
+<div class="flex-1 px-4 pb-8">
+<div class="space-y-3">
+<!-- Row 1 -->
+<div class="flex items-center justify-between p-4 bg-background-light dark:bg-gray-800/50 rounded-xl">
+<div class="flex flex-col">
+<span class="text-[#181113] dark:text-white font-bold text-base">14:20</span>
+<span class="text-[#89616f] dark:text-gray-400 text-xs">Имрӯз</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="text-[#181113] dark:text-white font-medium text-base">45 сония</span>
+<span class="text-[#89616f] dark:text-gray-400 text-xs">Давомнокӣ</span>
+</div>
+<div class="flex flex-col items-end">
+<span class="text-primary font-bold text-base">6 дақиқа</span>
+<span class="text-[#89616f] dark:text-gray-400 text-xs">Фосила</span>
+</div>
+</div>
+<!-- Row 2 -->
+<div class="flex items-center justify-between p-4 bg-background-light dark:bg-gray-800/50 rounded-xl opacity-80">
+<div class="flex flex-col">
+<span class="text-[#181113] dark:text-white font-bold text-base">14:12</span>
+<span class="text-[#89616f] dark:text-gray-400 text-xs">Имрӯз</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="text-[#181113] dark:text-white font-medium text-base">38 сония</span>
+<span class="text-[#89616f] dark:text-gray-400 text-xs">Давомнокӣ</span>
+</div>
+<div class="flex flex-col items-end">
+<span class="text-primary font-bold text-base">8 дақиқа</span>
+<span class="text-[#89616f] dark:text-gray-400 text-xs">Фосила</span>
+</div>
+</div>
+<!-- Row 3 -->
+<div class="flex items-center justify-between p-4 bg-background-light dark:bg-gray-800/50 rounded-xl opacity-60">
+<div class="flex flex-col">
+<span class="text-[#181113] dark:text-white font-bold text-base">14:02</span>
+<span class="text-[#89616f] dark:text-gray-400 text-xs">Имрӯз</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="text-[#181113] dark:text-white font-medium text-base">35 сония</span>
+<span class="text-[#89616f] dark:text-gray-400 text-xs">Давомнокӣ</span>
+</div>
+<div class="flex flex-col items-end">
+<span class="text-primary font-bold text-base">10 дақиқа</span>
+<span class="text-[#89616f] dark:text-gray-400 text-xs">Фосила</span>
+</div>
+</div>
+</div>
+</div>
+<!-- SingleButton (Action for later) -->
+<div class="p-4 bg-white dark:bg-background-dark border-t border-[#e6dbdf] dark:border-gray-800 sticky bottom-0">
+<button class="w-full flex cursor-pointer items-center justify-center overflow-hidden rounded-xl h-14 px-5 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] shadow-lg">
+<span class="truncate">Ба духтур занг занед</span>
+</button>
+</div>
+</div>
+</body></html>
